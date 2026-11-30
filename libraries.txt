@@ -1,0 +1,5 @@
+Automatic Temperature-Controlled Fan
+
+External libraries: none.
+Framework: PlatformIO Arduino framework (Arduino AVR core for Arduino Uno).
+Built-in APIs used: analogRead(), analogWrite(), pinMode(), Serial, map(), constrain(), delay().
